@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorritos Exclusive & Secret Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            background-color: #0f172a;
+            position: relative;
+            overflow: hidden;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .gold-text {
+            color: #d4af37;
+        }
+        .bg-gold {
+            background-color: #d4af37;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i class="fa-solid fa-anchor gold-text text-2xl"></i>
+                    <span class="serif-font font-bold text-2xl tracking-wider text-slate-800">ZORRITOS <span class="gold-text">VIP</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#experiencias" class="hover:text-amber-600 px-3 py-2 rounded-md text-sm font-medium transition">Experiencias</a>
+                        <a href="#secretos" class="hover:text-amber-600 px-3 py-2 rounded-md text-sm font-medium transition">Lugares Secretos</a>
+                        <a href="#pizarro" class="hover:text-amber-600 px-3 py-2 rounded-md text-sm font-medium transition">Puerto Pizarro</a>
+                        <a href="#reservas" class="bg-slate-900 text-white px-6 py-2 rounded-full text-sm font-medium hover:bg-slate-800 transition">Reservar</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white border-t" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#experiencias" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Experiencias</a>
+                <a href="#secretos" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Secretos</a>
+                <a href="#pizarro" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">Puerto Pizarro</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-bg relative h-screen flex items-center justify-center text-center px-4">
+        <!-- Overlay Image Placeholder -->
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80" alt="Atardecer Dorado en Zorritos" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <p class="text-amber-400 tracking-[0.3em] uppercase text-sm mb-4 font-bold">Tumbes, Perú</p>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 serif-font leading-tight">
+                El Secreto Mejor Guardado <br> del Norte
+            </h1>
+            <p class="text-xl text-gray-200 mb-10 font-light max-w-2xl mx-auto">
+                Descubre Zorritos más allá de la playa. Expediciones privadas, gastronomía en alta mar y rincones ocultos que pocos conocen.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#experiencias" class="px-8 py-4 bg-amber-500 text-white font-bold rounded-none hover:bg-amber-600 transition uppercase tracking-widest text-sm">
+                    Ver Tours Exclusivos
+                </a>
+                <a href="#contacto" class="px-8 py-4 border border-white text-white font-bold rounded-none hover:bg-white hover:text-slate-900 transition uppercase tracking-widest text-sm">
+                    Personalizar Viaje
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section: Secret Spots (Los Lugares Secretos) -->
+    <section id="secretos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-4">Zorritos: Los Rincones Secretos</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+                <p class="mt-4 text-gray-600">Acceso exclusivo a zonas alejadas del turismo masivo.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Spot 1 -->
+                <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1560680552-3298d0220670?auto=format&fit=crop&w=800&q=80" alt="Baños Termales Hervideros" class="w-full h-96 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-2xl text-white font-bold mb-2">Hervideros Spa Natural</h3>
+                        <p class="text-gray-300 text-sm">Pozas de barro medicinal en un entorno privado y surrealista.</p>
+                    </div>
+                </div>
+
+                <!-- Spot 2 -->
+                <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Geiser El Tubo Zorritos" class="w-full h-96 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-2xl text-white font-bold mb-2">El Tubo</h3>
+                        <p class="text-gray-300 text-sm">Un oasis escondido. Una fuente de agua termal natural brotando en el desierto.</p>
+                    </div>
+                </div>
+
+                <!-- Spot 3 -->
+                <div class="group relative overflow-hidden rounded-lg shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80" alt="Playa Virgen Sector Amotape" class="w-full h-96 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-2xl text-white font-bold mb-2">Playas Vírgenes del Sur</h3>
+                        <p class="text-gray-300 text-sm">Kilómetros de arena blanca sin hoteles ni multitudes. Solo tú y el mar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Premium Activities -->
+    <section id="experiencias" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-slate-800 mb-12 text-center serif-font">Experiencias Signature</h2>
+            
+            <!-- Feature: Ceviche a Bordo -->
+            <div class="flex flex-col md:flex-row items-center gap-10 mb-20">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1535043934128-6a3cb8592d3e?auto=format&fit=crop&w=800&q=80" alt="Plato de Ceviche a bordo de un bote" class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="inline-block bg-amber-100 text-amber-800 px-4 py-1 rounded-full text-xs font-bold tracking-wide uppercase">Gastronomía Vivencial</div>
+                    <h3 class="text-3xl font-bold text-slate-900">Pesca Artesanal & Ceviche a Bordo</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Vive la experiencia de pescar tu propio almuerzo con guías locales expertos. Navegaremos hacia zonas exclusivas donde prepararemos el ceviche más fresco de tu vida, con los peces recién salidos del mar, limón de la zona y ají limo, todo mientras flotas en el Pacífico.
+                    </p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-amber-500 mr-3"></i> Incluye equipo de pesca profesional</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-amber-500 mr-3"></i> Chef a bordo para preparación</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-amber-500 mr-3"></i> Bebidas heladas ilimitadas</li>
+                    </ul>
+                    <div class="flex items-center gap-4 pt-4">
+                        <span class="text-2xl font-bold text-slate-900">S/ 180.00</span>
+                        <span class="text-sm text-gray-500">por persona (Min. 2)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature: Adrenaline & Sunset -->
+            <div class="flex flex-col md:flex-row-reverse items-center gap-10 mb-20">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1475483768291-c756a31ef8bf?auto=format&fit=crop&w=800&q=80" alt="Fogata en la playa" class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="inline-block bg-cyan-100 text-cyan-800 px-4 py-1 rounded-full text-xs font-bold tracking-wide uppercase">Aventura & Relax</div>
+                    <h3 class="text-3xl font-bold text-slate-900">Adrenalina y Fogata Sunset</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Comienza la tarde con velocidad en nuestras motos acuáticas de alta gama recorriendo la costa. Al caer el sol, te espera un "setup" privado en la arena: fogata, marshmallows, cócteles de autor y música acústica bajo las estrellas.
+                    </p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan-600 mr-3"></i> 45 min de Moto Acuática</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan-600 mr-3"></i> Montaje de lujo con cojines y fogata</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan-600 mr-3"></i> Piqueos locales incluidos</li>
+                    </ul>
+                    <div class="flex items-center gap-4 pt-4">
+                        <span class="text-2xl font-bold text-slate-900">S/ 150.00</span>
+                        <span class="text-sm text-gray-500">por persona</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Feature: Turtles -->
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=800&q=80" alt="Nado con tortugas marinas" class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="inline-block bg-emerald-100 text-emerald-800 px-4 py-1 rounded-full text-xs font-bold tracking-wide uppercase">Naturaleza</div>
+                    <h3 class="text-3xl font-bold text-slate-900">Danza con Tortugas Marinas</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Un encuentro cercano y respetuoso con las gigantes tortugas verdes. Incluye traslado privado al muelle de El Ñuro (zona sur), equipo de snorkel, fotografía subacuática GoPro y seguro de vida.
+                    </p>
+                    <div class="flex items-center gap-4 pt-4">
+                        <span class="text-2xl font-bold text-slate-900">S/ 130.00</span>
+                        <span class="text-sm text-gray-500">por persona (Todo incluido)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section: Puerto Pizarro Tour -->
+    <section id="pizarro" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-amber-500 rounded-full opacity-10 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold serif-font text-amber-400">Expedición Manglares & Frontera</h2>
+                <p class="mt-4 text-gray-300 max-w-2xl mx-auto">Un viaje al ecosistema más biodiverso del norte, seguido de compras internacionales.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-slate-900 font-bold">1</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Santuario Nacional Los Manglares</h4>
+                            <p class="text-gray-400">Paseo en lancha privada por los esteros. Avistamiento de fragatas y recolección de conchas negras en vivo.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-slate-900 font-bold">2</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Zoocriadero de Cocodrilos</h4>
+                            <p class="text-gray-400">Visita exclusiva al criadero de Cocodrilos de Tumbes (especie única). Fotos seguras y guía biólogo.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-slate-900 font-bold">3</div>
+                        <div>
+                            <h4 class="text-xl font-bold">Isla del Amor & Hueso de Ballena</h4>
+                            <p class="text-gray-400">Tiempo de relax en playas de arena blanca dentro del manglar con piqueos tropicales.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 border-2 border-amber-500 rounded-full flex items-center justify-center flex-shrink-0 text-amber-500 font-bold"><i class="fa-solid fa-passport"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-amber-400">Bonus: Tour Fronterizo (Opcional)</h4>
+                            <p class="text-gray-400">Visita rápida a Aguas Verdes/Huaquillas para compras libres de impuestos y foto en el Puente Internacional.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm mt-8 border border-white/10">
+                        <p class="text-sm text-gray-300 uppercase tracking-wide">Precio Full Day Privado</p>
+                        <div class="flex items-baseline gap-2 mt-2">
+                            <span class="text-4xl font-bold text-white">S/ 220.00</span>
+                            <span class="text-gray-400">/persona</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">*Incluye traslados desde Zorritos, entradas, almuerzo típico y lancha privada.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1589556264800-08d4b38ccb43?auto=format&fit=crop&w=800&q=80" alt="Manglares de Tumbes" class="rounded-lg shadow-lg w-full h-64 object-cover transform translate-y-8">
+                    <img src="https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=800&q=80" alt="Zoocriadero de Cocodrilos" class="rounded-lg shadow-lg w-full h-64 object-cover">
+                    <img src="https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=800&q=80" alt="Isla del Amor" class="rounded-lg shadow-lg w-full h-64 object-cover transform translate-y-8">
+                    <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80" alt="Frontera Peru Ecuador" class="rounded-lg shadow-lg w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Booking Summary -->
+    <section id="reservas" class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <i class="fa-solid fa-crown text-4xl text-amber-500 mb-4"></i>
+            <h2 class="text-3xl font-bold mb-8">Personaliza tu Experiencia</h2>
+            <p class="mb-10 text-gray-600">Todos nuestros tours incluyen recogida en tu hotel en Zorritos, guía privado y seguro de viaje. Precios por persona.</p>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white shadow-xl rounded-lg overflow-hidden">
+                    <thead class="bg-slate-800 text-white">
+                        <tr>
+                            <th class="py-4 px-6 text-left">Actividad</th>
+                            <th class="py-4 px-6 text-left">Duración</th>
+                            <th class="py-4 px-6 text-left">Incluye</th>
+                            <th class="py-4 px-6 text-right">Precio (PEN)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-amber-50 transition">
+                            <td class="py-4 px-6 text-left font-bold">Ceviche a Bordo + Pesca</td>
+                            <td class="py-4 px-6 text-left">4 Horas</td>
+                            <td class="py-4 px-6 text-left text-sm">Equipo, Chef, Bebidas</td>
+                            <td class="py-4 px-6 text-right font-bold text-slate-800">S/ 180.00</td>
+                        </tr>
+                        <tr class="hover:bg-amber-50 transition">
+                            <td class="py-4 px-6 text-left font-bold">Motos Acuáticas + Fogata</td>
+                            <td class="py-4 px-6 text-left">Tarde / Noche</td>
+                            <td class="py-4 px-6 text-left text-sm">45min Moto, Cena ligera</td>
+                            <td class="py-4 px-6 text-right font-bold text-slate-800">S/ 150.00</td>
+                        </tr>
+                        <tr class="hover:bg-amber-50 transition">
+                            <td class="py-4 px-6 text-left font-bold">Nado con Tortugas VIP</td>
+                            <td class="py-4 px-6 text-left">3 Horas</td>
+                            <td class="py-4 px-6 text-left text-sm">Video GoPro, Snorkel, Traslado</td>
+                            <td class="py-4 px-6 text-right font-bold text-slate-800">S/ 130.00</td>
+                        </tr>
+                        <tr class="hover:bg-amber-50 transition">
+                            <td class="py-4 px-6 text-left font-bold">Full Day Manglares & Frontera</td>
+                            <td class="py-4 px-6 text-left">8 Horas (Full Day)</td>
+                            <td class="py-4 px-6 text-left text-sm">Almuerzo, Lancha Privada, Entradas</td>
+                            <td class="py-4 px-6 text-right font-bold text-slate-800">S/ 220.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-12">
+                <button class="bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:bg-green-700 transition flex items-center justify-center mx-auto gap-3">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> Reservar vía WhatsApp
+                </button>
+                <p class="text-xs text-gray-400 mt-4">Se requiere reserva con 24 horas de anticipación.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="serif-font font-bold text-2xl tracking-wider">ZORRITOS <span class="gold-text">VIP</span></span>
+                <p class="text-gray-500 text-sm mt-2">Turismo de experiencia en el norte del Perú.</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-facebook text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-tiktok text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

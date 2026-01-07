@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorritos Glamping & Resort</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        :root {
+            --primary: #5A6C57; /* Verde Oliva */
+            --secondary: #D4C4A8; /* Arena */
+            --dark: #2c352a; /* Texto oscuro */
+            --white: #fff;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; color: var(--dark); background: #fcfcfc; }
+        
+        /* --- HEADER --- */
+        header {
+            background: rgba(255,255,255,0.95); padding: 15px 40px; 
+            display: flex; justify-content: space-between; align-items: center;
+            position: fixed; top: 0; width: 100%; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            box-sizing: border-box;
+        }
+        .logo { font-size: 1.4rem; font-weight: bold; color: var(--primary); text-transform: uppercase; }
+        nav ul { list-style: none; display: flex; gap: 20px; padding: 0; margin: 0; }
+        nav a { text-decoration: none; color: var(--dark); font-weight: 500; font-size: 0.9rem; }
+        nav a:hover { color: var(--primary); }
+
+        /* --- HERO --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('image_26.jpg');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; color: white; padding: 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); }
+        .hero p { font-size: 1.2rem; max-width: 600px; text-shadow: 1px 1px 2px rgba(0,0,0,0.6); }
+        .btn {
+            background: var(--primary); color: white; padding: 12px 30px; border-radius: 25px;
+            text-decoration: none; font-weight: bold; display: inline-block; margin-top: 20px; border: none; cursor: pointer;
+        }
+
+        /* --- SECCIONES --- */
+        section { padding: 60px 40px; }
+        .section-title { text-align: center; color: var(--primary); font-size: 2.2rem; margin-bottom: 20px; }
+        .section-desc { text-align: center; max-width: 700px; margin: 0 auto 40px; color: #666; font-size: 1.1rem; }
+        
+        /* --- ACERCA DE --- */
+        .about p { max-width: 800px; margin: 0 auto; text-align: center; line-height: 1.6; }
+
+        /* --- PRODUCTOS --- */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .card img { width: 100%; height: 220px; object-fit: cover; }
+        .card-content { padding: 20px; }
+        .price { display: block; margin-top: 10px; color: var(--primary); font-weight: bold; }
+
+        /* --- SERVICIOS --- */
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .service-card { text-align: center; }
+        .service-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+
+        /* --- DIGITAL --- */
+        .digital-section { background: var(--primary); color: white; text-align: center; border-radius: 15px; margin: 40px; }
+        .digital-content { padding: 50px; }
+        .btn-secondary { 
+            background: var(--secondary); color: var(--dark); padding: 12px 30px; border-radius: 25px; 
+            text-decoration: none; font-weight: bold; border: none; cursor: pointer; display: inline-block;
+        }
+
+        /* --- FORMULARIOS --- */
+        .booking-section { background: #f4f4f4; }
+        .form-container { max-width: 500px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+
+        /* --- PLANO --- */
+        .map-img { width: 100%; max-width: 1000px; display: block; margin: 0 auto; border-radius: 10px; border: 3px solid var(--white); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        /* --- FOOTER --- */
+        footer { background: var(--dark); color: #ccc; text-align: center; padding: 40px; }
+        .social-icons { margin: 20px 0; font-size: 1.2rem; word-spacing: 20px; color: var(--secondary); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Zorritos Glamping</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Alojamiento</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#digital">Guía</a></li>
+                <li><a href="#reservas" style="color:var(--primary); font-weight:bold;">Reservar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Conecta con la Naturaleza</h1>
+        <p>Lujo rústico y confort frente al mar de Zorritos.</p>
+        <a href="#reservas" class="btn">Agendar mi Visita</a>
+    </section>
+
+    <section id="acerca">
+        <h2 class="section-title">Nuestra Esencia</h2>
+        <div class="about">
+            <p>Zorritos Glamping & Resort fusiona la arquitectura de concreto y bambú con el paisaje desértico de Tumbes. Un espacio diseñado para la desconexión total y el disfrute de los sentidos.</p>
+        </div>
+    </section>
+
+    <section id="productos">
+        <h2 class="section-title">Nuestros Alojamientos</h2>
+        <div class="grid-3">
+            <div class="card">
+                <img src="image_feca24.jpg" alt="Suite Familiar">
+                <div class="card-content">
+                    <h3>Suite Familiar</h3>
+                    <p>Espacio amplio para 4 personas. Diseño interconectado para compartir en familia.</p>
+                    <span class="price">S/ 450.00</span>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image_matrimonial.jpg" alt="Suite Matrimonial">
+                <div class="card-content">
+                    <h3>Suite Matrimonial</h3>
+                    <p>Ideal para 2 personas. Un refugio íntimo y acogedor frente al mar.</p>
+                    <span class="price">S/ 350.00</span>
+                </div>
+            </div>
+            <div class="card">
+                <img src="image_daypass.jpg" alt="Day Pass">
+                <div class="card-content">
+                    <h3>Day Pass</h3>
+                    <p>Disfruta de las instalaciones por un día. Acceso total a zonas comunes y almuerzo.</p>
+                    <span class="price">S/ 120.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2 class="section-title">Servicios e Instalaciones</h2>
+        <p class="section-desc">
+            Hemos diseñado cada rincón pensando en tu comodidad. Desde el primer cóctel al atardecer hasta la seguridad de tu vehículo, aquí encontrarás todo lo necesario para una experiencia inolvidable.
+        </p>
+
+        <div class="grid-4">
+            <div class="service-card">
+                <img src="image_fec9ca.jpg" alt="Estacionamiento">
+                <h3>Estacionamiento</h3>
+                <p>Seguridad privada.</p>
+            </div>
+            <div class="service-card">
+                <img src="image_fec9ea.jpg" alt="Recepción">
+                <h3>Recepción 24/7</h3>
+                <p>Atención personalizada.</p>
+            </div>
+            <div class="service-card">
+                <img src="image_fde166.jpg" alt="Zona de Descanso">
+                <h3>Zona de Descanso</h3>
+                <p>Relax frente al mar.</p>
+            </div>
+            <div class="service-card">
+                <img src="image_feca41.jpg" alt="Bar">
+                <h3>Bar de Playa</h3>
+                <p>Coctelería de autor.</p>
+            </div>
+            <div class="service-card">
+                <img src="image_feca04.jpg" alt="Restaurante">
+                <h3>Restaurante</h3>
+                <p>Gastronomía local.</p>
+            </div>
+            <div class="service-card">
+                <img src="image_feca08.jpg" alt="Baños">
+                <h3>Baños de Lujo</h3>
+                <p>Acabados premium.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Ubicación y Plano</h2>
+        <img src="image_25.jpg" class="map-img" alt="Plano General">
+    </section>
+
+    <section id="digital" class="digital-section">
+        <div class="digital-content">
+            <h2>Explora Tumbes</h2>
+            <p>Descarga nuestra guía turística exclusiva con los mejores lugares secretos de la zona.</p>
+            <a href="guia_tumbes.pdf" download="Guia_Zorritos_2026.pdf" class="btn-secondary">
+                Descargar PDF Gratis
+            </a>
+        </div>
+    </section>
+
+    <section id="reservas" class="booking-section">
+        <h2 class="section-title">Reserva de Citas</h2>
+        <div class="form-container">
+            <form action="https://formspree.io/f/xeeobdod" method="POST">
+                
+                <label>Nombre Completo:</label>
+                <input type="text" name="nombre_cliente" placeholder="Ej: Juan Pérez" required>
+                
+                <label>Tipo de Reserva:</label>
+                <select name="tipo_reserva">
+                    <option value="Familiar">Suite Familiar (4 personas)</option>
+                    <option value="Matrimonial">Suite Matrimonial (2 personas)</option>
+                    <option value="DayPass">Day Pass</option>
+                </select>
+
+                <label>Fecha Deseada:</label>
+                <input type="date" name="fecha_reserva" id="fecha-reserva" required>
+
+                <button type="submit" class="btn" style="width:100%;">Confirmar Cita</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="form-container" style="box-shadow: none; border: 1px solid #ddd;">
+            <p style="text-align: center;">¿Tienes dudas adicionales?</p>
+            
+            <form action="https://formspree.io/f/xeeobdod" method="POST">
+                
+                <input type="email" name="email_contacto" placeholder="Tu Correo Electrónico" required>
+                <textarea name="mensaje" rows="4" placeholder="Mensaje..." required></textarea>
+                
+                <button type="submit" class="btn" style="background: var(--dark);">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <h3>ZORRITOS GLAMPING & RESORT</h3>
+        <div class="social-icons">
+            <span>INSTAGRAM</span> <span>FACEBOOK</span> <span>TIKTOK</span>
+        </div>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Este código se ejecuta cuando la página carga
+        document.addEventListener('DOMContentLoaded', function() {
+            // 1. Obtener la fecha de hoy
+            const hoy = new Date();
+            
+            // 2. Formatearla a AAAA-MM-DD (formato que entiende el input date)
+            const anio = hoy.getFullYear();
+            let mes = hoy.getMonth() + 1; // Los meses van de 0 a 11, por eso sumamos 1
+            let dia = hoy.getDate();
+
+            // Si el mes o día es menor a 10, le agregamos un "0" al inicio (ej: 05 en vez de 5)
+            if (mes < 10) mes = '0' + mes;
+            if (dia < 10) dia = '0' + dia;
+
+            const fechaMinima = anio + '-' + mes + '-' + dia;
+
+            // 3. Buscar todas las cajas de fecha y aplicarles el bloqueo
+            const inputsFecha = document.querySelectorAll('input[type="date"]');
+            inputsFecha.forEach(function(input) {
+                input.setAttribute('min', fechaMinima);
+            });
+        });
+    </script>
+
+</body>
+</html>
